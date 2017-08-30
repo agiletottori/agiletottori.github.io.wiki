@@ -9,3 +9,4 @@ Welcome to the agiletottori.github.io wiki!
 * [2017.05.31](wiki/2017-05-31)
 * [2017.06.28](wiki/2017-06-28)
 * [2017.07.26](wiki/2017-07-26)
+* [2017.07.26](wiki/2017-08-30)
